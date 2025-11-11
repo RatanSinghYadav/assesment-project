@@ -8,7 +8,7 @@ function App() {
     <div className="App">
       <ChatInterface /> 
     </div>
-  );
+  ); 
 }
 
 export default App; 
