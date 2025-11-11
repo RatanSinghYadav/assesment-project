@@ -1,0 +1,13 @@
+!.env
+!.env.local
+!.env.development
+!.env.production
+!.env.test
+!.env.test.local
+!.env.test.development
+!.env.test.production
+!.env.test.development.local
+!.env.test.production.local
+!.env.test.development.production
+!.env.test.production.development
+!.env.example
